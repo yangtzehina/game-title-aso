@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "game-title-aso"
+version = "0.2.0"
+description = "Zero-dependency ASO/SEO game naming CLI & Agent Skill for TapTap, WeChat Mini Games, and Douyin Mini Games"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Yangtze" }]
+keywords = ["aso", "seo", "taptap", "wechat-minigame", "douyin", "game-naming", "cli", "agent-skills"]
+dependencies = []
+
+[project.scripts]
+game-title-aso = "aso_cli.cli:main"
+aso-screen = "aso_cli.cli:main"
+
+[tool.setuptools]
+packages = ["aso_cli"]
